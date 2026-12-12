@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="logo.png" alt="Oathfallen Games" width="260" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png" />
+    <img src="logo-light.png" alt="Oathfallen Games" width="260" />
+  </picture>
 
   <h3>An independent game studio building systems-driven games.</h3>
 
