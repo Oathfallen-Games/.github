@@ -12,12 +12,12 @@
 
 ---
 
-## 👋 About us
+## About us
 
 **Oathfallen Games** is a small independent studio. We care about games that *feel* good to play.
 
 
-## 📫 Get in touch
+## Get in touch
 
 For press, collaboration or anything else: **oathfallen.games@gmail.com**
 
