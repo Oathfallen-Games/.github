@@ -14,7 +14,7 @@
 
 ## About us
 
-**Oathfallen Games** is a small independent studio. We care about games that *feel* good to play.
+**Oathfallen Games** is a small independent game studio. We build games that *feel* good to play.
 
 
 ## Get in touch
